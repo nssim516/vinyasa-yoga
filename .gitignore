@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Secrets and virtualenvs (never commit)
+.env
+.env.*
+API_KEY
+venv/Lib/
+venv/Scripts/
+venv/pyvenv.cfg

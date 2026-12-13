@@ -38,7 +38,7 @@ import time
 from openai import OpenAI
 
 client = OpenAI(
-    api_key = "***REMOVED***"
+    api_key = os.environ["OPENAI_API_KEY"]
 )
 
 completion = client.chat.completions.create(
@@ -55,7 +55,7 @@ print(completion.choices[0].message.content.strip())
 time.sleep(1.5)
 
 
-API_KEY = open("API_KEY", "r").read()
+API_KEY = os.environ["OPENAI_API_KEY"]
 openai.api_key = API_KEY
 
 def chat_with_gpt(prompt):
